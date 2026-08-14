@@ -3,61 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kaden Hart</title>
+    <title>Kaden Hart’s Portfolio</title>
     <style>
+        :root {
+            --bg: #0a0a12;
+            --accent: #00e5ff;
+            --text: #e0e0ff;
+            --muted: #8892b0;
+        }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-            color: #e4e4e4;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 60px 20px 40px;
         }
         .container {
-            padding: 40px;
+            max-width: 860px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 70px;
         }
         h1 {
-            font-size: 3rem;
-            margin-bottom: 16px;
-            background: linear-gradient(90deg, #00d4ff, #00ff88);
+            font-size: 3.1rem;
+            margin-bottom: 12px;
+            background: linear-gradient(90deg, #00e5ff, #00ff9f);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
-        p {
-            font-size: 1.2rem;
-            color: #00ff88;
-            margin-bottom: 30px;
+        .subtitle {
+            font-size: 1.55rem;
+            color: var(--accent);
+            margin-bottom: 24px;
         }
-        .links {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            flex-wrap: wrap;
+        .bio {
+            max-width: 620px;
+            margin: 0 auto 80px;
+            font-size: 1.15rem;
+            color: var(--muted);
+            text-align: center;
         }
-        .links a {
-            color: #00d4ff;
-            text-decoration: none;
-            padding: 12px 24px;
-            border: 2px solid #00d4ff;
-            border-radius: 8px;
+        h2 {
+            font-size: 1.75rem;
+            margin-bottom: 28px;
+            color: var(--accent);
+            border-bottom: 1px solid #1a2338;
+            padding-bottom: 14px;
+        }
+        .writings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 24px;
+        }
+        .card {
+            background: #11141f;
+            border: 1px solid #1f2a44;
+            border-radius: 14px;
+            padding: 32px 28px;
             transition: all 0.3s ease;
         }
-        .links a:hover {
-            background: #00d4ff;
-            color: #1a1a2e;
+        .card:hover {
+            border-color: var(--accent);
+            transform: translateY(-6px);
+        }
+        .card-title {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: white;
+        }
+        .card-meta {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 22px;
+        }
+        .btn {
+            color: var(--accent);
+            border: 2px solid var(--accent);
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            background: var(--accent);
+            color: #0a0a12;
+        }
+        footer {
+            text-align: center;
+            margin-top: 90px;
+            color: var(--muted);
+            font-size: 0.95rem;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Kaden Hart</h1>
-        <p>Updated August 14, 2026 – Test change deployed! 🚀</p>
-        <div class="links">
-            <a href="/portfolio/">Portfolio</a>
-        </div>
+        <header>
+            <h1>Kaden Hart’s Portfolio</h1>
+            <div class="subtitle">Kaden Hart</div>
+            <p class="bio">WIP</p>
+        </header>
+
+        <section>
+            <h2>Writings</h2>
+            <div class="writings-grid">
+                <div class="card">
+                    <div class="card-title">The Stitched Camaro</div>
+                    <div class="card-meta">Screenplay • Final Draft • August 2026</div>
+                    <a href="writings/The_Stitched_Camaro.pdf" class="btn" target="_blank">Read the PDF</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            More writing samples will be added soon.
+        </footer>
     </div>
 </body>
 </html>
