@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kaden Hart’s Portfolio</title>
+    <title>Kaden Hart's Portfolio</title>
     <style>
         :root {
-            --bg: #0a0a12;
-            --accent: #00e5ff;
+            --bg: #0f0f1a;
+            --accent: #00f5ff;
             --text: #e0e0ff;
             --muted: #8892b0;
         }
@@ -17,111 +17,265 @@
             background: var(--bg);
             color: var(--text);
             line-height: 1.6;
-            padding: 60px 20px 40px;
+            padding: 40px 20px;
+            min-height: 100vh;
         }
         .container {
-            max-width: 860px;
+            max-width: 900px;
             margin: 0 auto;
         }
         header {
             text-align: center;
-            margin-bottom: 70px;
+            margin-bottom: 60px;
         }
         h1 {
-            font-size: 3.1rem;
-            margin-bottom: 12px;
-            background: linear-gradient(90deg, #00e5ff, #00ff9f);
+            font-size: 2.8rem;
+            margin-bottom: 8px;
+            background: linear-gradient(90deg, #00f5ff, #00ff9d);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
-        .subtitle {
-            font-size: 1.55rem;
+        .name {
+            font-size: 1.5rem;
             color: var(--accent);
-            margin-bottom: 24px;
+            margin-bottom: 16px;
         }
         .bio {
-            max-width: 620px;
-            margin: 0 auto 80px;
-            font-size: 1.15rem;
+            max-width: 600px;
+            margin: 0 auto 60px;
+            font-size: 1.1rem;
             color: var(--muted);
             text-align: center;
         }
         h2 {
-            font-size: 1.75rem;
-            margin-bottom: 28px;
+            font-size: 1.6rem;
+            margin-bottom: 24px;
             color: var(--accent);
-            border-bottom: 1px solid #1a2338;
-            padding-bottom: 14px;
+            border-bottom: 1px solid #1f2a44;
+            padding-bottom: 12px;
         }
-        .writings-grid {
+        .writings {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 24px;
         }
-        .card {
-            background: #11141f;
+        .writing-card {
+            background: #161625;
             border: 1px solid #1f2a44;
-            border-radius: 14px;
-            padding: 32px 28px;
+            border-radius: 12px;
+            padding: 28px;
             transition: all 0.3s ease;
         }
-        .card:hover {
+        .writing-card:hover {
             border-color: var(--accent);
-            transform: translateY(-6px);
+            transform: translateY(-4px);
         }
-        .card-title {
-            font-size: 1.4rem;
-            margin-bottom: 10px;
+        .writing-title {
+            font-size: 1.35rem;
+            margin-bottom: 12px;
             color: white;
         }
-        .card-meta {
+        .writing-meta {
             color: var(--muted);
             font-size: 0.95rem;
-            margin-bottom: 22px;
+            margin-bottom: 20px;
         }
         .btn {
+            display: inline-block;
             color: var(--accent);
-            border: 2px solid var(--accent);
-            padding: 12px 28px;
+            border: 1.5px solid var(--accent);
+            padding: 10px 24px;
             border-radius: 8px;
             text-decoration: none;
             font-weight: 500;
-            display: inline-block;
             transition: all 0.3s ease;
         }
         .btn:hover {
             background: var(--accent);
-            color: #0a0a12;
+            color: #0f0f1a;
         }
         footer {
             text-align: center;
-            margin-top: 90px;
+            margin-top: 80px;
             color: var(--muted);
-            font-size: 0.95rem;
+            font-size: 0.9rem;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>Kaden Hart’s Portfolio</h1>
-            <div class="subtitle">Kaden Hart</div>
-            <p class="bio">WIP</p>
+            <h1>Kaden Hart's Portfolio</h1>
+            <div class="name">Kaden Hart</div>
+            <p class="bio">Narrative designer, world-builder, and writer. Seeking game industry opportunities in Orange County / LA.</p>
         </header>
 
         <section>
-            <h2>Writings</h2>
-            <div class="writings-grid">
-                <div class="card">
-                    <div class="card-title">The Stitched Camaro</div>
-                    <div class="card-meta">Screenplay • Final Draft • August 2026</div>
-                    <a href="writings/The_Stitched_Camaro.pdf" class="btn" target="_blank">Read the PDF</a>
+            <h2>Prose & Screenplays</h2>
+            <div class="writings">
+
+                <div class="writing-card">
+                    <div class="writing-title">The Stitched Camaro</div>
+                    <div class="writing-meta">Screenplay</div>
+                    <a href="writings/the-stitched-camaro.pdf" class="btn" target="_blank">Read PDF</a>
                 </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Mechanism Origins 1</div>
+                    <div class="writing-meta">Prose • Draft</div>
+                    <a href="writings/Mechanism_Origins_1.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">First Prose</div>
+                    <div class="writing-meta">Prose</div>
+                    <a href="writings/First_Prose.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Pet Store</div>
+                    <div class="writing-meta">Short Story</div>
+                    <a href="writings/Pet_Store.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Pets Store</div>
+                    <div class="writing-meta">Short Story</div>
+                    <a href="writings/Pets_Store.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Pa and His Gun</div>
+                    <div class="writing-meta">Short Story</div>
+                    <a href="writings/Pa_and_His_Gun.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Appalachian Radio</div>
+                    <div class="writing-meta">Short Story</div>
+                    <a href="writings/Appalachian_Radio.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">A Town, a Widow, and the Devil</div>
+                    <div class="writing-meta">Short Story</div>
+                    <a href="writings/A_Town_a_Widow_and_the_Devil.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Auntie Gross Moss Story</div>
+                    <div class="writing-meta">Short Story</div>
+                    <a href="writings/Auntie_Gross_Moss_Story.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">What Is in the Ivy Bush</div>
+                    <div class="writing-meta">Short Story</div>
+                    <a href="writings/What_Is_in_the_Ivy_Bush.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section style="margin-top: 60px;">
+            <h2>Poetry</h2>
+            <div class="writings">
+
+                <div class="writing-card">
+                    <div class="writing-title">My Last Words</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/My_Last_Words.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Letter to a Stranger</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/Letter_to_a_Stranger.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">The Cost of It All</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/The_Cost_of_It_All.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">The Glory of Something Dear</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/The_Glory_of_Something_Dear.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">A Letter to Those Who Say Hi Back</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/A_Letter_to_Those_Who_Say_Hi_Back.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">An Elegy to Listening</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/An_Elegy_to_Listening.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Aubade</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/Aubade.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Blues</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/Blues.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Couplets</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/Couplets.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Rubber Duck</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/Rubber_Duck.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">An Ode to the Wii</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/An_Ode_to_the_Wii.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">An Ode to the Wii (Revision)</div>
+                    <div class="writing-meta">Poem • Revised</div>
+                    <a href="writings/An_Ode_to_the_Wii_Revision.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Abecedarian</div>
+                    <div class="writing-meta">Poem</div>
+                    <a href="writings/Abecedarian.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Concrete Poem 1</div>
+                    <div class="writing-meta">Concrete Poem</div>
+                    <a href="writings/Concrete_Poem_1.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
+                <div class="writing-card">
+                    <div class="writing-title">Concrete Poem & Paragraph Essay</div>
+                    <div class="writing-meta">Concrete Poem + Essay</div>
+                    <a href="writings/Concrete_Poem_and_Paragraph_Essay.pdf" class="btn" target="_blank">Read PDF</a>
+                </div>
+
             </div>
         </section>
 
         <footer>
-            More writing samples will be added soon.
+            All pieces are original creative writing by Kaden Hart.
         </footer>
     </div>
 </body>
